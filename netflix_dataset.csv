@@ -1,0 +1,21 @@
+show_id,type,title,director,country,release_year,rating,duration
+s1,Movie,Title 1,Director A,India,2018,PG,90 min
+s2,TV Show,Title 2,Director B,United States,2019,PG-13,95 min
+s3,Movie,Title 3,Director C,UK,2020,R,100 min
+s4,TV Show,Title 4,Director D,Canada,2021,TV-MA,2 Seasons
+s5,Movie,Title 5,Director A,India,2022,PG,1 Season
+s6,TV Show,Title 6,Director B,United States,2018,PG-13,90 min
+s7,Movie,Title 7,Director C,UK,2019,R,95 min
+s8,TV Show,Title 8,Director D,Canada,2020,TV-MA,100 min
+s9,Movie,Title 9,Director A,India,2021,PG,2 Seasons
+s10,TV Show,Title 10,Director B,United States,2022,PG-13,1 Season
+s11,Movie,Title 11,Director C,UK,2018,R,90 min
+s12,TV Show,Title 12,Director D,Canada,2019,TV-MA,95 min
+s13,Movie,Title 13,Director A,India,2020,PG,100 min
+s14,TV Show,Title 14,Director B,United States,2021,PG-13,2 Seasons
+s15,Movie,Title 15,Director C,UK,2022,R,1 Season
+s16,TV Show,Title 16,Director D,Canada,2018,TV-MA,90 min
+s17,Movie,Title 17,Director A,India,2019,PG,95 min
+s18,TV Show,Title 18,Director B,United States,2020,PG-13,100 min
+s19,Movie,Title 19,Director C,UK,2021,R,2 Seasons
+s20,TV Show,Title 20,Director D,Canada,2022,TV-MA,1 Season
