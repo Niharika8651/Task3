@@ -32,6 +32,3 @@ This task focuses on performing Exploratory Data Analysis (EDA) to understand da
 - Gained understanding of data distributions and relationships
 - Identified important features for prediction
 - Improved data analysis and visualization skills
-
-
-## 📁 Project Structure
